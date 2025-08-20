@@ -45,9 +45,11 @@ This project is designed using **TailwindCSS** with animations to make the websi
 ## ⚙️ Installation & Setup
 
 1. **Clone this repository**
-   ```bash
-   git clone https://github.com/yourusername/mastering-linkedin-landingpage.git
-   cd mastering-linkedin-landingpage
+
+```bash
+git clone https://github.com/yourusername/mastering-linkedin-landingpage.git
+cd mastering-linkedin-landingpage
+```
 
 Run the project
 
