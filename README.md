@@ -32,12 +32,15 @@ This project is designed using **TailwindCSS** with animations to make the websi
 
 ---
 
+```markdown
 ## 📂 Project Structure
+
+```text
 .
-├── index.html # Main HTML file
-├── /css # Tailwind or custom styles (if any)
-├── /js # JavaScript for interactivity
-└── /assets # Images, icons, and other assets
+├── index.html       # Main HTML file
+├── /css             # Tailwind or custom styles (if any)
+├── /js              # JavaScript for interactivity
+└── /assets          # Images, icons, and other assets
 
 
 ---
