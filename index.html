@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering LinkedIn for Career Growth</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/512/174/174857.png" type="image/svg+xml">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #0077B5 0%, #00A0DC 50%, #0084BF 100%);
+        }
+        
+        .cta-gradient {
+            background: linear-gradient(135deg, #0077B5 0%, #00A0DC 100%);
+        }
+        
+        .btn-glow:hover {
+            box-shadow: 0 0 20px rgba(0, 160, 220, 0.7);
+        }
+        
+        .btn-pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(0, 160, 220, 0.7);
+            }
+            70% {
+                transform: scale(1.05);
+                box-shadow: 0 0 0 10px rgba(0, 160, 220, 0);
+            }
+            100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(0, 160, 220, 0);
+            }
+        }
+        
+        .testimonial-slide {
+            transition: opacity 0.5s ease-in-out;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm fixed w-full z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <i class="fab fa-linkedin text-3xl text-[#0077B5]"></i>
+                        <span class="ml-2 text-xl font-bold text-gray-800">LinkedIn Mastery</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-gray-700 hover:text-[#0077B5] transition">About</a>
+                    <a href="#benefits" class="text-gray-700 hover:text-[#0077B5] transition">Benefits</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-[#0077B5] transition">Testimonials</a>
+                    <a href="#cta" class="px-4 py-2 rounded-md text-white bg-[#0077B5] hover:bg-[#005582] transition">Join Now</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-gray-700">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white pb-3 px-4">
+            <a href="#about" class="block py-2 text-gray-700 hover:text-[#0077B5]">About</a>
+            <a href="#benefits" class="block py-2 text-gray-700 hover:text-[#0077B5]">Benefits</a>
+            <a href="#testimonials" class="block py-2 text-gray-700 hover:text-[#0077B5]">Testimonials</a>
+            <a href="#cta" class="block px-4 py-2 mt-2 rounded-md text-white bg-[#0077B5] hover:bg-[#005582] text-center">Join Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient min-h-screen flex items-center pt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="text-white" data-aos="fade-right">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">Mastering LinkedIn for Career Growth</h1>
+                    <p class="text-xl md:text-2xl mb-8 opacity-90">Unlock career opportunities by optimizing your LinkedIn profile.</p>
+                    <button class="px-8 py-4 bg-white text-[#0077B5] rounded-lg font-bold text-lg btn-glow hover:scale-105 transition transform duration-300">
+                        Join Now <i class="fas fa-arrow-right ml-2"></i>
+                    </button>
+                </div>
+                <div data-aos="fade-left">
+                    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn Logo" class="w-full max-w-md mx-auto opacity-90 hover:scale-105 transition transform duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">Transform Your Professional Presence</h2>
+                    <p class="text-gray-600 mb-6">
+                        Our comprehensive course "Mastering LinkedIn for Career Growth" is designed to help professionals at all levels maximize their LinkedIn potential. In today's digital age, your LinkedIn profile is often the first impression you make on recruiters and potential employers.
+                    </p>
+                    <p class="text-gray-600 mb-8">
+                        Through our expert-led training, you'll learn how to craft a compelling profile, build a powerful network, engage with industry leaders, and unlock hidden job opportunities. Whether you're looking for a new job, seeking career advancement, or building your personal brand, this course will give you the competitive edge.
+                    </p>
+                    <button class="px-6 py-3 bg-[#0077B5] text-white rounded-lg font-medium hover:bg-[#005582] transition">
+                        Learn More <i class="fas fa-book-open ml-2"></i>
+                    </button>
+                </div>
+                <div data-aos="fade-left">
+                    <div class="bg-white p-8 rounded-xl shadow-lg card-hover">
+                        <div class="flex justify-center mb-6">
+                            <div class="bg-blue-100 p-4 rounded-full">
+                                <i class="fas fa-user-tie text-5xl text-[#0077B5]"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-bold text-center text-gray-800 mb-4">What You'll Learn</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                <span class="text-gray-700">Profile optimization techniques</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                <span class="text-gray-700">Networking strategies that work</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                <span class="text-gray-700">Content creation for engagement</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                <span class="text-gray-700">Job search and recruiter tactics</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Key Benefits</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Discover how our LinkedIn mastery course can accelerate your career growth</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Benefit 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300 card-hover" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-[#0077B5] text-4xl mb-4">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Professional Branding</h3>
+                    <p class="text-gray-600">Build a strong personal brand that stands out to recruiters and industry leaders.</p>
+                </div>
+                
+                <!-- Benefit 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300 card-hover" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-[#0077B5] text-4xl mb-4">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Effective Networking</h3>
+                    <p class="text-gray-600">Learn proven strategies to grow and leverage your professional network effectively.</p>
+                </div>
+                
+                <!-- Benefit 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300 card-hover" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-[#0077B5] text-4xl mb-4">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Recruiter Visibility</h3>
+                    <p class="text-gray-600">Optimize your profile to appear in recruiter searches and get noticed by hiring managers.</p>
+                </div>
+                
+                <!-- Benefit 4 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300 card-hover" data-aos="fade-up" data-aos-delay="400">
+                    <div class="text-[#0077B5] text-4xl mb-4">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Global Opportunities</h3>
+                    <p class="text-gray-600">Access job opportunities worldwide by creating an internationally appealing profile.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Success Stories</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Hear from professionals who transformed their careers</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto relative">
+                <!-- Testimonial Slides -->
+                <div class="overflow-hidden">
+                    <div id="testimonial-slides" class="flex transition-transform duration-500">
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial-slide min-w-full px-4">
+                            <div class="bg-white p-8 md:p-10 rounded-xl shadow-md" data-aos="zoom-in">
+                                <div class="flex items-center mb-6">
+                                    <img src="https://randomuser.me/api/portraits/women/43.jpg" alt="Sarah Johnson" class="w-16 h-16 rounded-full object-cover">
+                                    <div class="ml-4">
+                                        <h4 class="font-bold text-gray-800">Sarah Johnson</h4>
+                                        <p class="text-gray-600">Marketing Director</p>
+                                    </div>
+                                </div>
+                                <p class="text-gray-700 italic mb-6">
+                                    "This course completely changed how I approach LinkedIn. Within 3 months of implementing the strategies, I received 5 interview invitations and landed my dream job at a Fortune 500 company. The networking techniques alone were worth the investment!"
+                                </p>
+                                <div class="text-yellow-400">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial-slide min-w-full px-4">
+                            <div class="bg-white p-8 md:p-10 rounded-xl shadow-md" data-aos="zoom-in">
+                                <div class="flex items-center mb-6">
+                                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael Chen" class="w-16 h-16 rounded-full object-cover">
+                                    <div class="ml-4">
+                                        <h4 class="font-bold text-gray-800">Michael Chen</h4>
+                                        <p class="text-gray-600">Software Engineer</p>
+                                    </div>
+                                </div>
+                                <p class="text-gray-700 italic mb-6">
+                                    "As an introvert, I struggled with networking. This course gave me practical, actionable steps to build meaningful connections. I went from 200 to 2,000+ connections in 6 months and got recruited by a top tech company with a 40% salary increase."
+                                </p>
+                                <div class="text-yellow-400">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Testimonial 3 -->
+                        <div class="testimonial-slide min-w-full px-4">
+                            <div class="bg-white p-8 md:p-10 rounded-xl shadow-md" data-aos="zoom-in">
+                                <div class="flex items-center mb-6">
+                                    <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Emma Rodriguez" class="w-16 h-16 rounded-full object-cover">
+                                    <div class="ml-4">
+                                        <h4 class="font-bold text-gray-800">Emma Rodriguez</h4>
+                                        <p class="text-gray-600">HR Consultant</p>
+                                    </div>
+                                </div>
+                                <p class="text-gray-700 italic mb-6">
+                                    "I've been in HR for 10 years and thought I knew LinkedIn well. This course showed me how much I was missing! The content creation strategies helped me establish myself as a thought leader, leading to consulting opportunities I never imagined possible."
+                                </p>
+                                <div class="text-yellow-400">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Navigation Arrows -->
+                <button id="prev-testimonial" class="absolute left-0 top-1/2 -translate-y-1/2 -ml-4 bg-white p-2 rounded-full shadow-md hover:bg-gray-100 transition">
+                    <i class="fas fa-chevron-left text-[#0077B5]"></i>
+                </button>
+                <button id="next-testimonial" class="absolute right-0 top-1/2 -translate-y-1/2 -mr-4 bg-white p-2 rounded-full shadow-md hover:bg-gray-100 transition">
+                    <i class="fas fa-chevron-right text-[#0077B5]"></i>
+                </button>
+            </div>
+            
+            <!-- Dots Indicator -->
+            <div class="flex justify-center mt-8 space-x-2">
+                <button class="w-3 h-3 rounded-full bg-gray-300 testimonial-dot active" data-index="0"></button>
+                <button class="w-3 h-3 rounded-full bg-gray-300 testimonial-dot" data-index="1"></button>
+                <button class="w-3 h-3 rounded-full bg-gray-300 testimonial-dot" data-index="2"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="cta" class="py-20 cta-gradient">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div data-aos="zoom-in">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Join now and start your career journey today!</h2>
+                <p class="text-xl text-white opacity-90 mb-8 max-w-3xl mx-auto">
+                    Don't miss this opportunity to transform your professional presence and unlock new career possibilities.
+                </p>
+                <button class="px-8 py-4 bg-white text-[#0077B5] rounded-lg font-bold text-lg btn-pulse hover:scale-105 transition transform duration-300">
+                    Enroll Now <i class="fas fa-arrow-right ml-2"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fab fa-linkedin text-3xl text-[#0077B5]"></i>
+                        <span class="ml-2 text-xl font-bold">LinkedIn Mastery</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Empowering professionals to maximize their LinkedIn potential for career growth and opportunities.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition">About</a></li>
+                        <li><a href="#benefits" class="text-gray-400 hover:text-white transition">Benefits</a></li>
+                        <li><a href="#testimonials" class="text-gray-400 hover:text-white transition">Testimonials</a></li>
+                        <li><a href="#cta" class="text-gray-400 hover:text-white transition">Join Now</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2"></i>
+                            <span>contact@linkedinmastery.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-2"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 LinkedIn Mastery. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS (Animate On Scroll)
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Testimonial slider
+        const testimonialSlides = document.getElementById('testimonial-slides');
+        const prevBtn = document.getElementById('prev-testimonial');
+        const nextBtn = document.getElementById('next-testimonial');
+        const dots = document.querySelectorAll('.testimonial-dot');
+        
+        let currentSlide = 0;
+        const totalSlides = document.querySelectorAll('.testimonial-slide').length;
+        
+        function showSlide(index) {
+            testimonialSlides.style.transform = `translateX(-${index * 100}%)`;
+            currentSlide = index;
+            
+            // Update dots
+            dots.forEach((dot, i) => {
+                if (i === index) {
+                    dot.classList.add('bg-[#0077B5]');
+                    dot.classList.remove('bg-gray-300');
+                } else {
+                    dot.classList.remove('bg-[#0077B5]');
+                    dot.classList.add('bg-gray-300');
+                }
+            });
+        }
+        
+        prevBtn.addEventListener('click', () => {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            showSlide(currentSlide);
+        });
+        
+        nextBtn.addEventListener('click', () => {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            showSlide(currentSlide);
+        });
+        
+        // Dot navigation
+        dots.forEach(dot => {
+            dot.addEventListener('click', () => {
+                showSlide(parseInt(dot.getAttribute('data-index')));
+            });
+        });
+        
+        // Auto-advance testimonials
+        setInterval(() => {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            showSlide(currentSlide);
+        }, 5000);
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
