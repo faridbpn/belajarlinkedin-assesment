@@ -6,7 +6,7 @@ This project is designed using **TailwindCSS** with animations to make the websi
 ---
 
 ## 🚀 Demo
-🔗 [Live Demo](https://your-demo-link.vercel.app)  
+🔗 [Live Demo](https://belajarlinkedin.vercel.app/)  
 *(Replace with your actual Netlify/Vercel link)*
 
 ---
@@ -32,16 +32,13 @@ This project is designed using **TailwindCSS** with animations to make the websi
 
 ---
 
-```markdown
-## 📂 Project Structure
-
-```text
+```bash
 .
 ├── index.html       # Main HTML file
 ├── /css             # Tailwind or custom styles (if any)
 ├── /js              # JavaScript for interactivity
 └── /assets          # Images, icons, and other assets
-
+```
 
 ---
 
@@ -63,7 +60,6 @@ That’s it 🚀 no extra setup needed!
 ## 📖 Deployment
 
 Vercel: 
-
 https://belajarlinkedin.vercel.app/
 
 ## 📖 License
